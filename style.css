@@ -1,0 +1,23 @@
+:root{--bg:#080b12;--bg2:#101827;--c:#22e4ff;--b:#3b7bff;--t:#fff;--m:#a9b6cc;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(900px 500px at 85% 0,#3b7bff2b,transparent),var(--bg);color:var(--t);font:16px/1.65 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:'Chakra Petch',sans-serif;line-height:1.15}h1{font-size:clamp(2rem,5vw,3.6rem)}h2{margin-top:2.5em}a{color:var(--c)}p,li{max-width:70ch}small,footer{color:var(--m)}img,video{max-width:100%}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:12px 4vw;background:#080b12dd;backdrop-filter:blur(12px);border-bottom:1px solid #22e4ff33}
+.brand{display:flex;gap:8px;align-items:center;color:var(--t);text-decoration:none;font-size:1.2rem}nav{display:flex;flex-wrap:wrap;gap:14px}nav a{color:var(--m);text-decoration:none}nav a:hover,nav [aria-current]{color:var(--c)}#menu{display:none}
+main{max-width:1100px;margin:auto;padding:32px 4vw;min-height:70vh}footer{display:flex;flex-wrap:wrap;gap:20px;padding:28px 4vw;background:var(--bg2)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px;align-items:center;padding:4vh 0}.sub{font-size:1.3rem;color:var(--c)}
+.code{background:var(--bg2);border:1px solid #22e4ff55;border-radius:6px 28px;padding:24px;overflow:auto;min-height:220px;box-shadow:0 0 50px #3b7bff40;color:#bfeeff}
+.btn,button{display:inline-block;background:linear-gradient(90deg,var(--c),var(--b));color:#04101c;border:0;border-radius:8px;padding:10px 18px;font:600 .95rem 'IBM Plex Sans',sans-serif;cursor:pointer;text-decoration:none;margin:4px 0;transition:box-shadow .2s}
+.btn:hover,button:hover{box-shadow:0 0 22px #22e4ff88}.alt,button[aria-pressed=false]{background:transparent;color:var(--c);border:1px solid var(--c)}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}.card{background:#ffffff0a;border:1px solid #22e4ff30;border-radius:14px;padding:18px;backdrop-filter:blur(10px);transition:border-color .2s}.card:hover{border-color:var(--c)}.card img,.card video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.card h3{margin:.5em 0 .2em}
+input,textarea{display:block;width:100%;background:var(--bg2);color:var(--t);border:1px solid #ffffff30;border-radius:8px;padding:10px;font:inherit}input[type=range]{padding:0;accent-color:var(--c)}.row{display:flex;gap:8px;align-items:center}.row input{width:auto}
+form{display:grid;gap:12px;max-width:560px}.tools{margin:20px 0}.tools button,.player button{margin:6px 6px 0 0}.chips span{display:inline-block;border:1px solid var(--b);border-radius:20px;padding:4px 14px;margin:4px}.avatar{width:220px;border-radius:50%}
+.player{max-width:640px}#list button{background:none;color:var(--t)}#list [aria-current] button{color:var(--c)}dialog{background:var(--bg);border:1px solid var(--c);max-width:96vw}dialog img{display:block;width:90vw;max-height:82vh;object-fit:contain}
+@media(max-width:800px){#menu{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.locked header nav,.locked #menu,.locked footer a{display:none}.locked .brand{pointer-events:none}.locked main{max-width:620px}
+
+.brand{flex-direction:column;gap:2px;font-size:.85rem}img.me{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--c)}img.avatar.me{width:220px;height:220px}#bg{position:fixed;right:14px;bottom:14px;z-index:9}footer{padding-bottom:80px}
+
+:root[data-theme=light]{--bg:#f5f9ff;--bg2:#e6eefb;--c:#005bb5;--b:#2457d6;--t:#0b1426;--m:#465672;color-scheme:light}
+[data-theme=light] header{background:#ffffffe6}[data-theme=light] .card{background:#fff}[data-theme=light] .code{color:#0b3b66}[data-theme=light] .btn:not(.alt),[data-theme=light] button:not(.alt):not([aria-pressed=false]):not(#list button){color:#fff}
+[data-theme=light] input,[data-theme=light] textarea{border-color:#0b142640}.grid .card img,.grid .card video{object-fit:contain;background:var(--bg2);aspect-ratio:4/3}#theme{position:fixed;left:14px;bottom:14px;z-index:9}
